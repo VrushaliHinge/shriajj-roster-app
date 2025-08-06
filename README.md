@@ -1,1 +1,1 @@
-# shriajj-roster-app
+# shriajj roster app
